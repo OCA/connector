@@ -173,6 +173,9 @@ class ComponentRegistryCase:
             cls._build_component(self.comp_registry)
 
 
+# At install, as up to 19.0: post install, the addons depending on the tested
+# addon are installed and the module graph warns that their depends are missing
+@common.tagged("-post_install", "at_install")
 class TransactionComponentRegistryCase(common.TransactionCase, ComponentRegistryCase):
     """Adds Odoo Transaction in the base Component TestCase.
 

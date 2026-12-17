@@ -1,0 +1,11 @@
+[project]
+name = "odoo-addons-oca-connector"
+version = "20.0.20261217.0"
+dependencies = [
+    "odoo-addon-component==20.0.*",
+]
+classifiers=[
+    "Programming Language :: Python",
+    "Framework :: Odoo",
+    "Framework :: Odoo :: 20.0",
+]
